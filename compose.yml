@@ -1,0 +1,15 @@
+services:
+  landing-hack:
+    build: .
+    image: landing-hack:latest
+    container_name: landing-hack
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8082:80"
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klorridaa CTF — Latihan Capture The Flag Selalu Aktif</title>
+  <meta name="description" content="Klorridaa adalah platform latihan CTF selalu aktif: Web Exploitation, Forensics, Reverse Engineering, Network Security, dan Cryptography. Daftar, pilih challenge, kirim flag.">
+  <meta name="theme-color" content="#080a0c">
+  <link rel="canonical" href="https://hack.klorridaa.cc.cd/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Klorridaa">
+  <meta property="og:url" content="https://hack.klorridaa.cc.cd/">
+  <meta property="og:title" content="Klorridaa CTF — Latihan Capture The Flag Selalu Aktif">
+  <meta property="og:description" content="Latihan CTF yang menyala terus. Web Exploitation, Forensics, Reverse Engineering, Network Security, dan Cryptography di satu platform.">
+  <meta property="og:image" content="https://hack.klorridaa.cc.cd/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Klorridaa CTF — platform latihan Capture The Flag selalu aktif">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Klorridaa CTF — Latihan Capture The Flag Selalu Aktif">
+  <meta name="twitter:description" content="Latihan CTF yang menyala terus. Web Exploitation, Forensics, Reverse Engineering, Network Security, dan Cryptography.">
+  <meta name="twitter:image" content="https://hack.klorridaa.cc.cd/og.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Klorridaa CTF, kembali ke atas">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M11 9v18M11 18l11-9M11 18l11 9" fill="none" stroke="currentColor" stroke-width="2.5"/>
+          <rect x="25" y="24" width="5" height="5" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">KLORRIDAA<span class="brand-slash">/</span>CTF</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#apa-itu">Apa itu CTF</a>
+        <a href="#kategori">Kategori</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-mulai">Cara Mulai</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn-primary btn-small header-cta" href="https://ctf.klorridaa.cc.cd">Mulai Latihan</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-scan" aria-hidden="true"></div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="hero-path" aria-hidden="true"><span class="path-prompt">~/klorridaa</span><span class="path-dim"> $</span> ./mulai</p>
+          <h1 id="hero-title">Latihan CTF<br>yang menyala terus.</h1>
+          <p class="hero-lead">Klorridaa adalah platform latihan Capture The Flag yang bisa kamu buka kapan saja. Pilih kategori, pecahkan challenge, dan simpan progres di satu tempat.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="https://ctf.klorridaa.cc.cd" data-cta="hero-primary">Mulai Latihan</a>
+            <a class="btn btn-ghost btn-large" href="https://ctf.klorridaa.cc.cd/scoreboard" data-cta="hero-secondary">Lihat Scoreboard</a>
+          </div>
+
+          <p class="hero-note">Daftar dengan username, email, dan password. Tanpa menunggu jadwal event.</p>
+        </div>
+
+        <div class="terminal-wrap">
+          <div class="terminal" role="img" aria-label="Contoh tampilan terminal Klorridaa: platform latihan CTF selalu aktif dengan lima kategori.">
+            <div class="terminal-bar">
+              <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal-title">klorridaa@latihan: ~</span>
+              <span class="terminal-tag">always-on</span>
+            </div>
+            <div class="terminal-body">
+              <p class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">cat tentang.txt</span></p>
+              <p class="term-line t-out">Klorridaa — Capture The Flag at Klorridaa</p>
+              <p class="term-line t-out t-muted">Latihan CTF selalu aktif. Pilih kategori, kerja sesuai kecepatanmu.</p>
+              <p class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">ls kategori/</span></p>
+              <p class="term-line t-out t-accent">Web Exploitation&nbsp;&nbsp; Forensics</p>
+              <p class="term-line t-out t-accent">Reverse Engineering&nbsp;&nbsp; Network Security</p>
+              <p class="term-line t-out t-accent">Cryptography</p>
+              <p class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">./mulai</span></p>
+              <p class="term-line t-out">Daftar <span class="t-dim">-&gt;</span> pilih challenge <span class="t-dim">-&gt;</span> kirim flag</p>
+              <p class="term-line term-cursor"><span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></p>
+            </div>
+          </div>
+          <div class="terminal-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-explainer" id="apa-itu" aria-labelledby="apa-itu-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="apa-itu-title">Apa itu CTF?</h2>
+          <p class="section-lead">Capture The Flag adalah cara belajar keamanan siber dengan memecahkan teka-teki. Tujuannya menemukan <strong>flag</strong> tersembunyi, lalu mengirimkannya sebagai bukti solusi.</p>
+        </div>
+
+        <div class="explainer-grid">
+          <blockquote class="explainer-quote">
+            <p>“Soal yang baik tidak cuma punya satu jawaban benar. Ia membuatmu paham kenapa jawabannya benar.”</p>
+            <footer>Catatan latihan Klorridaa</footer>
+          </blockquote>
+
+          <div class="explainer-notes">
+            <article class="note-block">
+              <h3>Untuk pemula</h3>
+              <p>Kamu tidak perlu sudah jadi ahli. Mulai dari challenge yang terasa paling ringan, baca deskripsi dengan teliti, dan manfaatkan petunjuk bila buntu.</p>
+            </article>
+            <article class="note-block">
+              <h3>Legal dan terkendali</h3>
+              <p>Semua latihan berjalan di lingkungan Klorridaa. Tidak ada target di luar platform, jadi aman untuk mencoba teknik baru.</p>
+            </article>
+            <article class="note-block">
+              <h3>Belajar dengan ritme sendiri</h3>
+              <p>Platform ini selalu aktif. Kerjakan satu soal, tinggalkan, lalu lanjutkan lagi saat sudah punya ide baru.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-categories" id="kategori" aria-labelledby="kategori-title">
+      <div class="wrap">
+        <div class="section-head section-head-row">
+          <div>
+            <h2 id="kategori-title">Lima medan latihan.</h2>
+          </div>
+          <p class="section-lead section-lead-narrow">Pilih kategori yang ingin kamu bedah. Tiap bidang punya cara berpikir dan tools yang berbeda.</p>
+        </div>
+
+        <div class="category-list">
+          <article class="category-row">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="0"/><path d="M2.5 8h19M7 6h.01M10 6h.01"/><path d="M8.5 12.5l-2 2 2 2M15.5 12.5l2 2-2 2M13 12l-2 5"/></svg>
+            </div>
+            <h3>Web Exploitation</h3>
+            <p>Cari celah di aplikasi web: input, autentikasi, sesi, dan logika server.</p>
+            <span class="category-slug" aria-hidden="true">web</span>
+          </article>
+
+          <article class="category-row">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="0"/><path d="M3 9h18"/><path d="M9 9v11"/><circle cx="15" cy="14.5" r="2.5"/><path d="M16.8 16.3L19 18.5"/></svg>
+            </div>
+            <h3>Forensics</h3>
+            <p>Bongkar file, metadata, dan jejak digital untuk menemukan petunjuk yang tersembunyi.</p>
+            <span class="category-slug" aria-hidden="true">forensics</span>
+          </article>
+
+          <article class="category-row">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="0"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M9.5 9.5h5v5h-5z"/></svg>
+            </div>
+            <h3>Reverse Engineering</h3>
+            <p>Pahami cara program bekerja dari binary atau kode yang sudah dikompilasi.</p>
+            <span class="category-slug" aria-hidden="true">reversing</span>
+          </article>
+
+          <article class="category-row">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 11l9-5M7.5 13l9 5"/><rect x="10" y="10.5" width="4" height="3" fill="none"/></svg>
+            </div>
+            <h3>Network Security</h3>
+            <p>Amati protokol, tangkap lalu lintas, dan temukan kelemahan di layanan jaringan.</p>
+            <span class="category-slug" aria-hidden="true">network</span>
+          </article>
+
+          <article class="category-row">
+            <div class="category-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2 2M13.5 9.5l2 2"/><path d="M6 15h4"/></svg>
+            </div>
+            <h3>Cryptography</h3>
+            <p>Pecahkan cipher, hash, dan skema enkripsi dengan penalaran matematis.</p>
+            <span class="category-slug" aria-hidden="true">crypto</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-features" id="fitur" aria-labelledby="fitur-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="fitur-title">Yang menemanimu belajar.</h2>
+          <p class="section-lead">Tiga hal yang membuat latihan terasa seperti bermain, bukan sendirian menebak-nebak.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature feature-score">
+            <div class="feature-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+              </span>
+              <h3>Scoreboard</h3>
+            </div>
+            <p>Lihat papan skor publik dan pantau progres solve-mu. Cocok untuk mengukur ritme belajar sendiri.</p>
+            <a class="text-link" href="https://ctf.klorridaa.cc.cd/scoreboard">Buka scoreboard <span class="link-arrow" aria-hidden="true"></span></a>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 00-3.5 10.9V17h7v-3.1A6 6 0 0012 3z"/><path d="M9.5 20h5M10 22h4"/></svg>
+              </span>
+              <h3>Hint</h3>
+            </div>
+            <p>Buntu itu normal. Challenge menyediakan petunjuk bertahap yang bisa dibuka saat kamu butuh dorongan kecil.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-top">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="0"/><rect x="3" y="13" width="18" height="7" rx="0"/><path d="M7 7.5h.01M7 16.5h.01M17 7.5h2M17 16.5h2"/></svg>
+              </span>
+              <h3>Start instance</h3>
+            </div>
+            <p>Untuk challenge container tertentu, nyalakan instance latihan dari halaman challenge lalu ikuti alamat koneksi yang muncul.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-steps" id="cara-mulai" aria-labelledby="cara-mulai-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="cara-mulai-title">Mulai dalam tiga langkah.</h2>
+          <p class="section-lead">Tidak perlu menyiapkan banyak hal. Buka platform, pilih satu challenge, dan mulai.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-num" aria-hidden="true">01</div>
+            <div class="step-body">
+              <h3>Buat akun</h3>
+              <p>Buka halaman Register, isi username, email, dan password. Setelah punya akun, kamu bisa menyimpan progres solve.</p>
+              <a class="text-link" href="https://ctf.klorridaa.cc.cd/register">Daftar sekarang <span class="link-arrow" aria-hidden="true"></span></a>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">02</div>
+            <div class="step-body">
+              <h3>Pilih challenge</h3>
+              <p>Masuk ke halaman Challenges, pilih kategori yang ingin dicoba, lalu baca deskripsi soal dan petunjuknya.</p>
+              <a class="text-link" href="https://ctf.klorridaa.cc.cd/challenges">Lihat challenges <span class="link-arrow" aria-hidden="true"></span></a>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">03</div>
+            <div class="step-body">
+              <h3>Kirim flag</h3>
+              <p>Setelah menemukan flag, kirim di halaman challenge. Progres dan skor bisa kamu lihat di scoreboard.</p>
+              <a class="text-link" href="https://ctf.klorridaa.cc.cd/scoreboard">Cek scoreboard <span class="link-arrow" aria-hidden="true"></span></a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="faq-intro">
+          <h2 id="faq-title">Pertanyaan yang sering muncul.</h2>
+          <p class="section-lead">Belum yakin mulai dari mana? Ini jawaban singkat untuk beberapa hal yang biasanya ditanyakan.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Saya pemula. Apakah bisa ikut?</summary>
+            <p>Bisa. Klorridaa adalah platform latihan. Mulai dari challenge yang terasa paling ringan, baca deskripsi dengan teliti, dan buka petunjuk saat buntu.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apa itu flag?</summary>
+            <p>Flag adalah string bukti bahwa kamu berhasil memecahkan challenge. Kirim flag di halaman challenge; jangan bagikan ke peserta lain.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apakah harus ikut event atau jadwal tertentu?</summary>
+            <p>Tidak. Ini platform latihan yang selalu aktif. Kamu bisa mulai kapan saja dan mengerjakan sesuai kecepatanmu.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bagaimana cara daftar?</summary>
+            <p>Buka halaman Register di ctf.klorridaa.cc.cd, isi username, email, dan password, lalu kirim formulir pendaftaran. Setelah itu kamu bisa masuk dan mulai memilih challenge.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apa kegunaan tombol start instance?</summary>
+            <p>Pada challenge container tertentu, tombol itu menyalakan instance latihan khusus untukmu. Setelah menyala, ikuti alamat atau port koneksi yang tampil di halaman challenge.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apakah saya perlu menginstal tools?</summary>
+            <p>Tergantung challenge. Soal web bisa dikerjakan lewat browser; forensics, network, reverse engineering, dan cryptography sering membutuhkan tools di komputer sendiri.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta-panel">
+          <div class="cta-copy">
+            <p class="cta-kicker">~/klorridaa $ siap?</p>
+            <h2 id="cta-title">Challenge pertama menunggumu.</h2>
+            <p>Buka Klorridaa, pilih satu kategori, dan mulai dari satu soal. Tidak perlu menunggu event berikutnya.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-large" href="https://ctf.klorridaa.cc.cd" data-cta="final-primary">Mulai Latihan</a>
+            <a class="btn btn-outline-dark btn-large" href="https://ctf.klorridaa.cc.cd/register">Daftar Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Klorridaa CTF, kembali ke atas">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+            <rect x="1" y="1" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M11 9v18M11 18l11-9M11 18l11 9" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="25" y="24" width="5" height="5" fill="currentColor"/>
+          </svg>
+          <span class="brand-text">KLORRIDAA<span class="brand-slash">/</span>CTF</span>
+        </a>
+        <p>Halaman promosi untuk platform latihan CTF Klorridaa.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a href="https://ctf.klorridaa.cc.cd">Mulai Latihan</a>
+        <a href="https://ctf.klorridaa.cc.cd/register">Daftar</a>
+        <a href="https://ctf.klorridaa.cc.cd/challenges">Challenges</a>
+        <a href="https://ctf.klorridaa.cc.cd/scoreboard">Scoreboard</a>
+      </nav>
+
+      <p class="footer-note">Klorridaa CTF // <span id="year">2026</span></p>
+    </div>
+  </footer>
+</body>
+</html>
